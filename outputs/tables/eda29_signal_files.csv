@@ -1,0 +1,5 @@
+class,file,excerpt_samples,excerpt_seconds,min,max,std
+Normal,normal.csv,48000,4.0,-0.251,0.227,0.0651
+Ball fault,ball_fault_007.csv,48000,4.0,-0.579,0.663,0.1395
+Inner race fault,inner_race_007.csv,48000,4.0,-1.501,1.607,0.2804
+Outer race fault,outer_race_007.csv,48000,4.0,-5.222,5.304,1.0598

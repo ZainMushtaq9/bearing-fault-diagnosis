@@ -1,0 +1,5 @@
+fault,rms,peak,kurtosis,spectral_centroid
+Ball fault,0.1405,0.4423,-0.0405,708.1239
+Inner race fault,0.2804,1.4023,4.4354,711.018
+Normal,0.0658,0.2054,-0.1162,798.9481
+Outer race fault,1.0516,4.5275,3.6705,803.3225

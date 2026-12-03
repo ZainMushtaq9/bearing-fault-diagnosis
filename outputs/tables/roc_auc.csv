@@ -1,0 +1,6 @@
+class,roc_auc
+Normal,1.0
+Ball fault,1.0
+Inner race fault,0.999
+Outer race fault,0.999
+macro average,0.9995

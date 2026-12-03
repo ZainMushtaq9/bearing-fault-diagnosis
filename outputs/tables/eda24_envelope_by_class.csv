@@ -1,0 +1,5 @@
+fault,envelope_rms,envelope_peak,envelope_kurtosis
+Ball fault,0.1977,0.4616,-0.0172
+Inner race fault,0.3959,1.4592,4.6343
+Normal,0.0924,0.2267,-0.057
+Outer race fault,1.4871,4.6276,1.7824

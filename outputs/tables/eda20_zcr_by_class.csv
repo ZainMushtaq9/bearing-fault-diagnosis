@@ -1,0 +1,5 @@
+fault,mean,std
+Ball fault,0.1214,0.0038
+Inner race fault,0.1275,0.0052
+Normal,0.1719,0.0128
+Outer race fault,0.1324,0.002

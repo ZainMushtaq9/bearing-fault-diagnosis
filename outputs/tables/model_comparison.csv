@@ -1,0 +1,4 @@
+model,test_n,accuracy,balanced_accuracy,f1_macro,f1_weighted
+XGBoost,74,0.9865,0.9861,0.9861,0.9865
+RandomForest,74,1.0,1.0,1.0,1.0
+Majority baseline,74,0.2568,0.25,0.0,0.2568
