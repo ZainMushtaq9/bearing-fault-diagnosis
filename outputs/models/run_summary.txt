@@ -1,0 +1,10 @@
+Bearing fault diagnosis - run summary
+Signals: 4 drive-end vibration excerpts, 12 kHz, 4 seconds each (48,000 samples per class): Normal, Ball fault 0.007 in, Inner race fault 0.007 in, Outer race fault 0.007 in
+Windows: 1,024 samples, 512 hop -> 368 windows (92 per class), 21 time-frequency features per window
+Split: stratified 80/20, seed 42 -> train 294 / test 74 windows
+XGBoost test: accuracy 0.9865, balanced accuracy 0.9861, F1 macro 0.9861
+RandomForest test: accuracy 1.0000, balanced accuracy 1.0000, F1 macro 1.0000
+XGBoost 5-fold CV (train): mean 0.9966 +- 0.0068
+Majority-class baseline accuracy: 0.2568
+SHAP top feature: std (mean |SHAP| 1.3281)
+Note: windows from the same 4-second excerpt appear in both train and test (random split of windows), so the test score measures window classification, not generalisation to a new recording.
